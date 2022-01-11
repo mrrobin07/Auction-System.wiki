@@ -12,7 +12,7 @@
 * Aleadin Nizhum
 
 ## Work division:
- *###  Robin :sold player list
+ ### *Robin :sold player list
 ### * Sohag: Team list
 ### * Bayazid: Bid
 ### * Imran: Search player
