@@ -1,11 +1,13 @@
 Date: 19-01-22
 Time: 11.30
+Platform: zoom
+
 Attendance :
 
-Al imran 
-A.H.bayazid 
-Mustafizur Rahman Robin
-Al yadin Nijhum
+# Al imran 
+# A.H.bayazid 
+# Mustafizur Rahman Robin
+# Al yadin Nijhum
  
 Progress  
 ##Al imran:working on code
