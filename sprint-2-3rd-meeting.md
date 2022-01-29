@@ -1,22 +1,22 @@
-Date: 19-01-22
-Time: 11.30
-Platform: zoom
+# Date: 19-01-22
+# Time: 11.30
+# Platform: zoom
 
-Attendance :
+# Attendance :
 
-# Al imran 
-# A.H.bayazid 
-# Mustafizur Rahman Robin
-# Al yadin Nijhum
+Al imran 
+A.H.bayazid 
+Mustafizur Rahman Robin
+Al yadin Nijhum
  
-Progress  
-##Al imran:working on code
+# Progress  
+Al imran:working on code
 
-##A.H.Bayazid: working hard to stand up a very beautiful 
+A.H.Bayazid: working hard to stand up a very beautiful 
 project and that is very close to us
 
-##Mr Robin: works well as well dedicated to his best.
+Mr Robin: works well as well dedicated to his best.
 
-##Al yadin Nijhum: working hard to finish his ending part of team work 
+Al yadin Nijhum: working hard to finish his ending part of team work 
 
-##m.m.shohag:working a code almost finished 
+m.m.shohag:working a code almost finished 
