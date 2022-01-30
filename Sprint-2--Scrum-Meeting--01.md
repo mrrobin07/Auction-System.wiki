@@ -1,0 +1,21 @@
+Date:12-01-2022
+Time:11pm
+
+# Objectives
+In this meeting we discussed our project and distibute our individual task.
+
+# Team Members
+1. Mustafijur rahman robin
+2. A.H. Bayazid
+3. M.M Shohag mia
+4. Al Imran
+5. Al eadin nizhum
+
+# Features
+* There are five types of features will use in sprint 2.
+* Sold player list
+* Team list
+* Bid
+* Search player
+* Change password
+
