@@ -20,8 +20,10 @@ In this meeting we discussed our project and distibute our individual task.
 * Change password
 
 # Update About The Features
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|     Feature      | Team Member |      Deadline      | progress |
+|:----------------:|:-----------:|:------------------:|:--------:|
+| sold player List |    Robin    | 16th January, 2022 |    0%    |
+|        Bid       |   Bayazid   | 16th January, 2022 |    0%    |
+|     Team List    |    Sohag    |  16th january 2022 |    0%    |
+|   Search Player  |    Imran    |  16th january 2022 |    0%    |
+|  Change Password |    Nizhum   |  16th january 2022 |    0%    |
