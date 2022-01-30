@@ -19,3 +19,9 @@ In this meeting we discussed our project and distibute our individual task.
 * Search player
 * Change password
 
+# Update About The Features
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
