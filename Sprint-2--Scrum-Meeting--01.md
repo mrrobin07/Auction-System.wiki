@@ -27,3 +27,11 @@ In this meeting we discussed our project and distibute our individual task.
 |     Team List    |    Sohag    |  16th january 2022 |    0%    |
 |   Search Player  |    Imran    |  16th january 2022 |    0%    |
 |  Change Password |    Nizhum   |  16th january 2022 |    0%    |
+
+# Problem Occurs
+Our team member bayazid faced some issues when he tried to push folder in to our git repository and face some issue linked up in database.
+
+# Todays Planing
+1.We have to complete all the task before the deadline.
+2.update the Trello & slack properly
+3.we share our problem and try to sloved them.
