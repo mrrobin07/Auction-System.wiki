@@ -12,7 +12,7 @@ In this meeting we discussed our project and distibute our individual task.
 5. Al eadin nizhum
 
 # Features
-* There are five types of features will use in sprint 2.
+There are five types of features will use in sprint 2.
 * Sold player list
 * Team list
 * Bid
