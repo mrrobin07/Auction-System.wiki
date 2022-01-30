@@ -1,7 +1,7 @@
-Date:11-02-2022
-Time:11pm
+# Date:11-02-2022
+# Time:11pm
 
-Objective
+#Objective
 In this meeting ,we discuss which features are used during sprint-2 and select features for every member .
 
 # Team Member
@@ -20,4 +20,16 @@ Search player
 Change password
 
 # Allocation of the features
-|
+
+|     Feature      | Team Member |      Deadline      | progress |
+|:----------------:|:-----------:|:------------------:|:--------:|
+| sold player List |    Robin    | 16th January, 2022 |    0%    |
+|        Bid       |   Bayazid   | 16th January, 2022 |    0%    |
+|     Team List    |    Sohag    |  16th january 2022 |    0%    |
+|   Search Player  |    Imran    |  16th january 2022 |    0%    |
+|  Change Password |    Nizhum   |  16th january 2022 |    0%    |
+
+# Decision
+We have to completed all the task between the deadline.
+
+
