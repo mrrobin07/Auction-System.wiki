@@ -32,6 +32,6 @@ In this meeting we discussed our project and distibute our individual task.
 Our team member bayazid faced some issues when he tried to push folder in to our git repository and face some issue linked up in database.
 
 # Todays Planing
-1.We have to complete all the task before the deadline.
-2.update the Trello & slack properly
-3.we share our problem and try to sloved them.
+1. We have to complete all the task before the deadline.
+2. update the Trello & slack properly
+3. we share our problem and try to sloved them.
