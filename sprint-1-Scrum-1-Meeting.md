@@ -5,24 +5,25 @@
 In this meeting we discuss which features are used during sprint -1 and select features for every member
 
 # Team Member
-Mustafijur Rahman Robin
-A.H.Bayazid
-M.M.Sohag Mia
-Al Imran
-Al Eadin Nizhum
+1. Mustafijur Rahman Robin
+2. A.H.Bayazid
+3. M.M.Sohag Mia
+4. Al Imran
+5. Al Eadin Nizhum
 
 # Features
 There we five types of features will use in sprint-1
-Admin login
-Player bats
-Add franchisers
-Add player
-Add category
+* Admin login
+* Player bats
+* Add franchisers
+* Add player
+* Add category
 
 # Allocation of Features 
 
 |     Feature      | Team Member |      Deadline      | progress |
 |:----------------:|:-----------:|:------------------:|:--------:|
+
 | Add Franchiesrs |    Robin    | 8th January, 2022 |    0%    |
 |   Admin login      |   Bayazid   | 8th January, 2022 |    0%    |
 |    Add category    |    Sohag    |  8thth january 2022 |    0%    |
