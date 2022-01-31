@@ -18,3 +18,13 @@ Player bats
 Add franchisers
 Add player
 Add category
+
+# Allocation of Features 
+
+|     Feature      | Team Member |      Deadline      | progress |
+|:----------------:|:-----------:|:------------------:|:--------:|
+| Add Franchiesrs |    Robin    | 8th January, 2022 |    0%    |
+|   Admin login      |   Bayazid   | 8th January, 2022 |    0%    |
+|    Add category    |    Sohag    |  8thth january 2022 |    0%    |
+|   Add player  |    Imran    |  8th january 2022 |    0%    |
+|  Player bats |    Nizhum   |  8th january 2022 |    0%    |
