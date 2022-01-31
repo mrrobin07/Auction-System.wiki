@@ -28,3 +28,7 @@ Add category
 |    Add category    |    Sohag    |  8thth january 2022 |    0%    |
 |   Add player  |    Imran    |  8th january 2022 |    0%    |
 |  Player bats |    Nizhum   |  8th january 2022 |    0%    |
+
+# Planning for Today
+We have to complete the task between the deadline
+Have to create individual branch in current github repository
