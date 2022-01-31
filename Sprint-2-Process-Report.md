@@ -1,7 +1,7 @@
 # Date:11-01-2022
 # Time:11pm
 
-#Objective
+# Objective
 In this meeting ,we discuss which features are used during sprint-2 and select features for every member .
 
 # Team Member
