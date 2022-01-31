@@ -1,5 +1,5 @@
-Date:12-01-2022
-Time:11pm
+# Date:12-01-2022
+# Time:11pm
 
 # Objectives
 In this meeting we discussed our project and distibute our individual task.
